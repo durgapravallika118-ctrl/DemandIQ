@@ -38,6 +38,7 @@ FastAPI REST API
         |
         v
 React Dashboard
+```
 ### Technology Stack
 
 - Python, Pandas, NumPy
